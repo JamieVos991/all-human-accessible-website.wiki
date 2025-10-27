@@ -14,9 +14,9 @@ Accessibility: 88
 
 Mensen met een slechte zicht, kleurenblind zijn of slechte monitoren kunnen dit nauwelijks tot niet lezen.
 
-<img src="https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/NavKoning.png" width="400" alt="Uitslag Lighthouse" />
+<img src="https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/NavKoning.png" width="400" alt="Nav" />
 
-<img src="https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/ContrastKoning.png" width="400" alt="Uitslag Lighthouse" />
+<img src="https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/ContrastKoning.png" width="400" alt="Footer" />
 
 
 ## Names and labels
