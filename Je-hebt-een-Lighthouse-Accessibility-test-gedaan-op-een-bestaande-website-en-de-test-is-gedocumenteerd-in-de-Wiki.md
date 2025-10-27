@@ -4,9 +4,7 @@ Ik heb de website van mijn [werk](https://www.dekoningalkmaar.nl/) onderzocht, d
 
 Accessibility: 88
 
-![Uitslag Lighthouse](web/assets/images/Uitslag.png)
-![Uitslag Lighthouse](https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/Uitslag.png)
-
+<img src="https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/Uitslag.png" width="400" alt="Uitslag Lighthouse" />
 
 
 ## Contrast
@@ -15,6 +13,11 @@ Accessibility: 88
 - **Links rely on color to be distinguishable:** De links zien er te veel uit als gewone tekst, dit moet beter onderscheiden worden van de rest van de tekst en achtergrond).
 
 Mensen met een slechte zicht, kleurenblind zijn of slechte monitoren kunnen dit nauwelijks tot niet lezen.
+
+<img src="https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/NavKoning.png" width="400" alt="Uitslag Lighthouse" />
+
+<img src="https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/ContrastKoning.png" width="400" alt="Uitslag Lighthouse" />
+
 
 ## Names and labels
 
