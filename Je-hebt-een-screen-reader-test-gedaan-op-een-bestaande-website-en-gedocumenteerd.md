@@ -12,4 +12,6 @@ Verbeteren van de algemene ondersteuning voor toetsenbordnavigatie legt een basi
 
 - Een goed teken is dat de off-screen elementen niet hinderen voor screen readers.
 
-![aria labels](url)
+<img src="https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/aria-label.png" width="400" alt="Aria labels" />
+
+
