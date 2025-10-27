@@ -4,6 +4,11 @@ Ik heb de website van mijn [werk](https://www.dekoningalkmaar.nl/) onderzocht, d
 
 Accessibility: 88
 
+![Uitslag Lighthouse](web/assets/images/Uitslag.png)
+![Uitslag Lighthouse](https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/Uitslag.png)
+
+
+
 ## Contrast
 
 - **Background and foreground colors do not have a sufficient contrast ratio:** Lage contrast letters is moeilijk tot onmogelijk voor de gebruiker om te lezen.
