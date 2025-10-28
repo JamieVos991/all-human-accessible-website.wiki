@@ -11,7 +11,7 @@
 * [Heading en Landmarks test](https://github.com/JamieVos991/all-human-accessible-website/wiki/Je-hebt-een-headings-and-landmarks-test-gedaan-op-een-bestaande-website-en-gedocumenteerd)
 
 
-## Website voor opdrachtgever
+## Website voor de opdrachtgever
 
 * [WCAG Audit]()
 
