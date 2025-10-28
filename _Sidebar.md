@@ -13,12 +13,12 @@
 
 ## Website voor opdrachtgever
 
-*
+*[WCAG Audit]()
 
 ### Tests
 
-*
-*
-*
-*
-*
+* [Lighthouse Accessibility test]()
+* [Keyboard navigatie test]()
+* [Screen reader test]()
+* [Interactive elements test]()
+* [Heading en Landmarks test]()
