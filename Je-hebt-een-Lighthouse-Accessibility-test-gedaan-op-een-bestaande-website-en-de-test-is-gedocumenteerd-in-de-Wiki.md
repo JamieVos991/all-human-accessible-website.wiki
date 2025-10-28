@@ -10,7 +10,7 @@ Accessibility: 88
 ## Contrast
 
 - **Background and foreground colors do not have a sufficient contrast ratio:** Lage contrast letters is moeilijk tot onmogelijk voor de gebruiker om te lezen. Je zou de tekst gewoon wit kunnen maken zoals de andere tekst, met een underline, pointerevents, hover effecten, etc. 
-- **Links rely on color to be distinguishable:** Ik vind het een apart dat _Reserveren_ wel met een border geschreven is, dat maakt de links veel uit zien als gewone tekst, dit moet beter onderscheiden worden van de rest van de tekst en achtergrond. 
+- **Links rely on color to be distinguishable:** Ik vind het een apart dat _Reserveren_ wel met een border geschreven is, dat maakt de andere links veel uit zien als gewone tekst, dit moet beter onderscheiden worden van elkaar. Geef alle links een border of geen.  
 
 Mensen met een slechte zicht, kleurenblind zijn of slechte monitoren kunnen dit nauwelijks tot niet lezen.
 
