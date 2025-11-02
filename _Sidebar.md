@@ -22,5 +22,5 @@
 * [Keyboard navigatie test](https://github.com/JamieVos991/all-human-accessible-website/wiki/Je-hebt-een-keyboard-navigatie-test-gedaan-op-de-website-voor-de-opdrachtgever-en-gedocumenteerd-in-de-Wiki)
 * [Screen reader test](https://github.com/JamieVos991/all-human-accessible-website/wiki/Je-hebt-een-screen-reader-test-gedaan-op-de-website-voor-de-opdrachtgever-en-gedocumenteerd)
 * [Interactive elements test](https://github.com/JamieVos991/all-human-accessible-website/wiki/Je-hebt-een-interactive-elements-test-gedaan-op-mijn-website-voor-de-opdrachtgever-en-gedocumenteerd)
-* [Heading en Landmarks test]()
+* [Heading en Landmarks test](https://github.com/JamieVos991/all-human-accessible-website/wiki/Je-hebt-een-headings-and-landmarks-test-gedaan-op-de-website-voor-de-opdrachtgever-en-gedocumenteerd)
 <br>
