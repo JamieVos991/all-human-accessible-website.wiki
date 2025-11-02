@@ -1,6 +1,6 @@
 # Lighthouse Accessibility
 WCAG (Web Content Accessibility Guidelines) zegt hoe je moet ontwerpen en coderen zodat iedereen een website kan gebruiken, ook zonder muis, zonder zicht, of met spraak- of toetsenbordbediening.
-Ik heb [mijn eigen](https://www.dekoningalkmaar.nl/) website voor de opdrachtgever onderzocht.
+Ik heb [mijn eigen](https://jamievos991.github.io/all-human-accessible-website/web/) website voor de opdrachtgever onderzocht.
 
 Accessibility: 78
 
