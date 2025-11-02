@@ -2,10 +2,8 @@
 
 ## Headings
 
-Lighthouse heeft gedetecteerd dat de heading structuur niet in logische volgorde is en dat maakt de site minder goed toegankelijk.
+Op mijn website heb ik netjes gebruik gemaakt van `<h1>`, `<h2>` en `<h3>`. Ik heb deze ook op juiste volgorde gehanteerd. Wat ook goed gaat op keyboard navigatie of screen readers. 
 
 ## Landmarks
 
-Wat me opvalt als ik naar de elementen kijkt in de inspector, zie ik dat er heel veel gebruik wordt gemaakt van `<div>`'s. Ik zie een `<main>`,  een `<header>` en voorderest alleen maar `<div>`'s zonder rollen. 
-
-<img src="https://raw.githubusercontent.com/JamieVos991/all-human-accessible-website/main/web/assets/images/headings.png" width="400" alt="Uitslag Lighthouse" />
+In mijn code heb ik gebruikt gemaakt van een `<main>` die alles wrapt, `<header>`'s met `<nav>`, een best wat `<ul>`'s. En helemaal onderaan een footer. Ik probeer altijd zo min mogelijk `<div>`'s te gebruiken. 
