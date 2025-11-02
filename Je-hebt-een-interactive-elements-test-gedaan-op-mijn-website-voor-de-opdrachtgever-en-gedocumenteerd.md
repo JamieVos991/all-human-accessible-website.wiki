@@ -12,3 +12,5 @@ Er zijn veel manieren om interactieve elementen herkenbaar te maken. Een veelgeb
 
 
 - De focus rings zien er goed uit. 
+
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/17e92592-c220-4870-9b80-9ee05e727a92" />
